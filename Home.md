@@ -1,1 +1,1 @@
-Welcome to the BVM-Help-Wiki-Public wiki!
+Welcome to the BVM-Help-Wiki!
